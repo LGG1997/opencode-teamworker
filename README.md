@@ -6,8 +6,6 @@ It coordinates multiple specialized agents inside a team using a **declarative w
 
 ## Architecture
 
-![Architecture](docs/structure.png)
-
 - **Team Leader (Orchestrator)**: The sole scheduler for a team. Reads the workflow DAG, dispatches ready workers in parallel, synthesizes handoff briefs, reviews results, triggers rework on defects, and syncs with sibling teams via the Group blackboard.
 - **Team Members (Workers)**: Isolated sessions executing assigned DAG nodes. Parallel teammates can coordinate asynchronously via the intra-team mailbox. Workers cannot directly access cross-team Groups or spawn nested teams.
 - **Group Shared Space (Blackboard)**: Optional cross-team synchronization layer. Teams configured with the same `group` share structured issues, blockers, interface changes, decisions, and milestones strictly through their leaders.
