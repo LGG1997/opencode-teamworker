@@ -1,6 +1,6 @@
-# opencode-team
+# opencode-teamworker
 
-A general-purpose multi-agent team orchestration plugin for [OpenCode](https://opencode.ai/).
+A general-purpose multi-agent team orchestration plugin for OpenCode, originally built for highly parallel, large-scale chip verification.
 
 It coordinates multiple specialized agents inside a team using a **declarative workflow DAG**, a **Team Leader orchestrator**, an **atomic file-based intra-team mailbox**, and a **leader-only cross-team Group blackboard**.
 
