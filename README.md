@@ -1,4 +1,4 @@
-# opencode-teamworker
+# opencode-teamwork v0.1
 
 A general-purpose multi-agent team orchestration plugin for OpenCode, originally built for highly parallel, large-scale chip verification.
 
